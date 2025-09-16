@@ -67,6 +67,11 @@ def move_side_a():
 
 
 def move_side_b():
+    print('Moving side b')
+    x = 600
+    for y in range(90, 490, 5):
+        draw_boy(x, y)
+        x -= 2.5
     pass
 
 
