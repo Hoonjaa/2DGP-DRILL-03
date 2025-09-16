@@ -60,6 +60,9 @@ def draw_boy(x: float, y: float):
 
 
 def move_side_a():
+    print('Moving side a')
+    for x in range(200, 600, 5):
+        draw_boy(x, 90)
     pass
 
 
