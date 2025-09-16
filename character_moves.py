@@ -35,9 +35,9 @@ def move_left():
 
 def move_rectangle():
     print("move rectangle")
-    # move_top()
-    # move_right()
-    # move_bottom()
+    move_top()
+    move_right()
+    move_bottom()
     move_left()
     pass
 
@@ -59,9 +59,14 @@ def draw_boy(x: float, y: float):
     delay(0.1)
 
 
+def move_triangle():
+    pass
+
+
 while True:
     # move_circle()
-    move_rectangle()
+    # move_rectangle()
+    move_triangle()
     break
     pass
 
